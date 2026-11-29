@@ -1,0 +1,8 @@
+﻿# AI/tooling session data
+.remember/
+.claude/
+practice/.claude/
+
+# empty native output dirs
+/android/
+/ios/
